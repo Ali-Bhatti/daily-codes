@@ -1,6 +1,7 @@
 // Leet code Problem: 713 
 // Subarray Product Less Than K
 // https://leetcode.com/problems/subarray-product-less-than-k/description/
+// Video link for explanation: https://www.facebook.com/reel/1291520726326051
 
 /**
  * @param {number[]} nums
